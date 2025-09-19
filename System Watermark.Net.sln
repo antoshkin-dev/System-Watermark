@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35913.81
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "System Watermark.Net", "System Watermark.Net.vbproj", "{59F7B072-CFEF-4B05-B8D9-57350C621CC6}"
+EndProject
+Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "System Watermark Runner", "System Watermark Runner\System Watermark Runner.vbproj", "{794CA0B2-7E7C-4EC1-ABFC-E2CB76004BBB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{59F7B072-CFEF-4B05-B8D9-57350C621CC6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{59F7B072-CFEF-4B05-B8D9-57350C621CC6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{59F7B072-CFEF-4B05-B8D9-57350C621CC6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{59F7B072-CFEF-4B05-B8D9-57350C621CC6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{794CA0B2-7E7C-4EC1-ABFC-E2CB76004BBB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{794CA0B2-7E7C-4EC1-ABFC-E2CB76004BBB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{794CA0B2-7E7C-4EC1-ABFC-E2CB76004BBB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{794CA0B2-7E7C-4EC1-ABFC-E2CB76004BBB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {8004DA53-42A7-440B-8C53-1DA7862C4FA5}
+	EndGlobalSection
+EndGlobal
